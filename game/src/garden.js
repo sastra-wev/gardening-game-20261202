@@ -91,6 +91,10 @@ export function endDay(state) {
   }
   if (state.day >= DAYS_PER_SEASON) {
     state.phase = 'summary';
+    // Nothing the player grew is ever lost: when the season closes, the
+    // market buys whatever is still sitting in the basket.
+    const { total } = sellBasket(state);
+    if (total > 0) events.push('autosell');
     return events;
   }
   state.day += 1;

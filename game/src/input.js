@@ -125,6 +125,9 @@ function handleClick(state, x, y) {
     sounds.day();
     if (state.phase === 'summary') {
       sounds.season();
+      say(state, events.includes('autosell')
+        ? 'The season is done — the market bought your leftover basket.'
+        : 'The season is done — time to count the harvest.');
     } else if (events.includes('rain')) {
       say(state, 'Rain in the night — every bed drank deep.');
     } else if (events.includes('thirsty')) {

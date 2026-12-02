@@ -22,7 +22,9 @@ season that never waits for you.
    Basket and sell the basket for coins. Each season favours one bonus crop
    that sells for half again as much.
 5. **Survive the season** — after day 14 the season is counted: beds planted,
-   crops picked, plump harvests, coins earned. Then the next season begins.
+   crops picked, plump harvests, coins earned. Anything still in the basket
+   is sold at market for you — nothing you grew is ever lost. Then the next
+   season begins.
 
 Keyboard: `1`–`5` choose a crop, `W` the watering can, `H` harvest,
 `Space` ends the day.
